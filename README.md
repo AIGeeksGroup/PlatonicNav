@@ -5,7 +5,7 @@ This is the official repository for the paper:
 > **PlatonicNav: Unveiling Semantic Correspondence in Navigation with Platonic Topological Maps**
 >
 > Junlin Long<sup>1*</sup>, Zeyu Zhang<sup>2*&dagger;</sup>, Xu Deng<sup>3*</sup>, Yiran Wang<sup>1*</sup>  
-> Yue Yang<sup>2</sup>, Luke Borgnolo<sup>2</sup>, Maxwell Twelftree<sup>2</sup>, Yang Zhao<sup>4&ddagger;</sup>
+> Yue Yang<sup>2&ddagger;</sup>, Luke Borgnolo<sup>2</sup>, Maxwell Twelftree<sup>2</sup>, Yang Zhao<sup>4&ddagger;</sup>
 >
 > <sup>1</sup>USYD &nbsp; <sup>2</sup>Maincode &nbsp; <sup>3</sup>UNSW &nbsp; <sup>4</sup>La Trobe
 >
