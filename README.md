@@ -9,7 +9,7 @@ This is the official repository for the paper:
 >
 > <sup>1</sup>USYD &nbsp; <sup>2</sup>Maincode &nbsp; <sup>3</sup>UNSW &nbsp; <sup>4</sup>La Trobe
 >
-> <sup>*</sup>Equal contribution. <sup>&dagger;</sup>Project lead. <sup>&ddagger;</sup>Corresponding author: y.zhao2@latrobe.edu.au.
+> <sup>*</sup>Equal contribution. <sup>&dagger;</sup>Project lead. <sup>&ddagger;</sup>Corresponding authors.
 >
 > ***AAMAS 2027 Findings***
 
