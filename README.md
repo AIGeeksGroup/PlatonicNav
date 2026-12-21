@@ -10,6 +10,8 @@ This is the official repository for the paper:
 > <sup>1</sup>USYD &nbsp; <sup>2</sup>Maincode &nbsp; <sup>3</sup>UNSW &nbsp; <sup>4</sup>La Trobe
 >
 > <sup>*</sup>Equal contribution. <sup>&dagger;</sup>Project lead. <sup>&ddagger;</sup>Corresponding author: y.zhao2@latrobe.edu.au.
+>
+> ***AAMAS 2027 Findings***
 
 ### [Paper](https://arxiv.org/abs/2606.01788) | [Website](https://aigeeksgroup.github.io/PlatonicNav) | [Code](https://github.com/AIGeeksGroup/PlatonicNav)
 
