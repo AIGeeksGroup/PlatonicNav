@@ -1,9 +1,45 @@
 cff-version: 1.2.0
-title: "PlatonicNav"
 message: "If you use PlatonicNav, please cite the paper."
+title: "PlatonicNav: Unveiling Semantic Correspondence in Navigation with Platonic Topological Maps"
 authors:
-  - family-names: "TODO"
-    given-names: "TODO"
-version: 0.1.0
-date-released: 2026-05-14
-
+  - family-names: Long
+    given-names: Junlin
+  - family-names: Zhang
+    given-names: Zeyu
+  - family-names: Deng
+    given-names: Xu
+  - family-names: Wang
+    given-names: Yiran
+  - family-names: Yang
+    given-names: Yue
+  - family-names: Borgnolo
+    given-names: Luke
+  - family-names: Twelftree
+    given-names: Maxwell
+  - family-names: Zhao
+    given-names: Yang
+date-released: 2026-06-01
+url: "https://github.com/AIGeeksGroup/PlatonicNav"
+preferred-citation:
+  type: article
+  title: "PlatonicNav: Unveiling Semantic Correspondence in Navigation with Platonic Topological Maps"
+  authors:
+    - family-names: Long
+      given-names: Junlin
+    - family-names: Zhang
+      given-names: Zeyu
+    - family-names: Deng
+      given-names: Xu
+    - family-names: Wang
+      given-names: Yiran
+    - family-names: Yang
+      given-names: Yue
+    - family-names: Borgnolo
+      given-names: Luke
+    - family-names: Twelftree
+      given-names: Maxwell
+    - family-names: Zhao
+      given-names: Yang
+  journal: "arXiv preprint arXiv:2606.01788"
+  year: 2026
+  url: "https://arxiv.org/abs/2606.01788"

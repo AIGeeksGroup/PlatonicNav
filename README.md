@@ -21,7 +21,7 @@ This is the official repository for the paper:
 
 ## Abstract
 
-Embodied visual navigation, where an agent perceives a complex environment and acts to reach a goal from raw sensory input, underpins a wide range of applications such as household service robotics, assistive robotics, and large-scale autonomous exploration. However, recent attempts to unify vision-and-language navigation (VLN) and object goal navigation (ObjNav) remain at the level of architectural fusion, mixed-task training, and large vision-language pretraining, without examining whether independently trained vision and language encoders may already share a common semantic structure. Moreover, even object-centric topological maps still ground language goals through explicit cross-modal supervision such as CLIP or large vision-language models, leaving open whether such grounding is possible from a purely vision-built map. To address these challenges, we extend the *Platonic Representation Hypothesis* to embodied navigation and recast vision-only ObjNav, cross-modal ObjNav, and VLN as three different interfaces to the same object-centric semantic manifold. We further introduce **PlatonicNav**, a training-free framework whose **Platonic Topological Map** fuses geometric and semantic node distances from a self-supervised visual encoder, and grounds language goals via *blind matching* without any paired vision-language data. Extensive experiments on simulation benchmarks including HM3D-IIN, OVON, and R2R-CE on MP3D, together with deployment on Unitree Go2, which demonstrate that **PlatonicNav** generalizes across tasks, modalities, and embodiments without explicit cross-modal training.
+Embodied visual navigation, where an agent perceives a complex environment and acts to reach a goal from raw sensory input, underpins a wide range of applications such as household service robotics, assistive robotics, and large-scale autonomous exploration. However, recent attempts to unify vision-and-language navigation (VLN) and object goal navigation (ObjNav) remain at the level of architectural fusion, mixed-task training, and large vision-language pretraining, without examining whether independently trained vision and language encoders may already share a common semantic structure. Moreover, even object-centric topological maps still ground language goals through explicit cross-modal supervision such as CLIP or large vision-language models, leaving open whether such grounding is possible from a purely vision-built map. To address these challenges, we extend the *Platonic Representation Hypothesis* to embodied navigation and recast vision-only ObjNav, cross-modal ObjNav, and VLN as three different interfaces to the same object-centric semantic manifold. We further introduce **PlatonicNav**, a training-free framework whose **Platonic Topological Map** fuses geometric and semantic node distances from a self-supervised visual encoder, and grounds language goals via *blind matching* without paired vision-language data. Extensive experiments on simulation benchmarks including HM3D-IIN, OVON, and R2R-CE on MP3D, together with deployment on Unitree Go2, demonstrate that **PlatonicNav** generalizes across tasks, modalities, and embodiments without explicit cross-modal training.
 
 ## Overview
 
@@ -70,13 +70,21 @@ src/platonicnav/
 └── pipeline/     # OVON, HM3D-IIN, and R2R-CE pipeline runners
 ```
 
+## Supplementary Material
+
+The supplementary material of the paper is available as a [PDF](docs/supplementary.pdf), and the videos are on the [project website](https://aigeeksgroup.github.io/PlatonicNav).
+
+## Limitations
+
+See [Additional Limitations](docs/limitations.md) for further limitations of the paper and the code release.
+
 ## Citation
 
 ```bibtex
 @article{platonicnav2026,
   title={PlatonicNav: Unveiling Semantic Correspondence in Navigation with Platonic Topological Maps},
   author={Long, Junlin and Zhang, Zeyu and Deng, Xu and Wang, Yiran and Yang, Yue and Borgnolo, Luke and Twelftree, Maxwell and Zhao, Yang},
-  journal={arXiv preprint},
+  journal={arXiv preprint arXiv:2606.01788},
   year={2026}
 }
 ```
